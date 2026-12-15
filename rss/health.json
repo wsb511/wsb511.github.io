@@ -41,13 +41,13 @@
   "electrek": {
    "label": "Electrek",
    "path": "rss/electrek.xml",
-   "status": "fault",
+   "status": "recovered",
    "since": "2026-12-15T18:27:53.554Z",
-   "recoveredAt": null,
+   "recoveredAt": "2026-12-15T19:37:53.039Z",
    "problems": [
     "超过 6 小时没有成功采集（最后一次成功：12-15 20:26）"
    ],
-   "item": "<item><title>【故障·第1天】Electrek：超过 6 小时没有成功采集（最后一次成功：12-15 20:26）</title><link>https://wsb511.github.io/rss/electrek.xml</link><guid isPermaLink=\"false\">feed-health:electrek:1797359273554:d1</guid><pubDate>Tue, 15 Dec 2026 18:27:53 GMT</pubDate><description>自 12-16 02:27（东八区）起检测到：超过 6 小时没有成功采集（最后一次成功：12-15 20:26）。故障持续期间每天会有一条新提醒，恢复后会出现一条「已恢复」。本条由 GAS 看门狗自动生成，不是新闻内容。</description></item>",
+   "item": "<item><title>【已恢复】Electrek：采集与发布已恢复正常（故障约 1 小时）</title><link>https://wsb511.github.io/rss/electrek.xml</link><guid isPermaLink=\"false\">feed-health:electrek:1797359273554:ok</guid><pubDate>Tue, 15 Dec 2026 19:37:53 GMT</pubDate><description>故障期间：12-16 02:27 至 12-16 03:37（东八区）。当时的问题：超过 6 小时没有成功采集（最后一次成功：12-15 20:26）。本条由 GAS 看门狗自动生成，不是新闻内容。</description></item>",
    "subscribed": [
     {
      "url": "https://raw.githubusercontent.com/wsb511/wsb511.github.io/main/rss/electrek.xml",
@@ -59,13 +59,13 @@
   "eletricvehicles": {
    "label": "Eletric Vehicles",
    "path": "rss/eletricvehicles.xml",
-   "status": "fault",
+   "status": "recovered",
    "since": "2026-12-15T12:47:54.019Z",
-   "recoveredAt": null,
+   "recoveredAt": "2026-12-15T19:37:53.039Z",
    "problems": [
     "超过 6 小时没有成功采集（最后一次成功：12-15 14:19）"
    ],
-   "item": "<item><title>【故障·第1天】Eletric Vehicles：超过 6 小时没有成功采集（最后一次成功：12-15 14:19）</title><link>https://wsb511.github.io/rss/eletricvehicles.xml</link><guid isPermaLink=\"false\">feed-health:eletricvehicles:1797338874019:d1</guid><pubDate>Tue, 15 Dec 2026 12:47:54 GMT</pubDate><description>自 12-15 20:47（东八区）起检测到：超过 6 小时没有成功采集（最后一次成功：12-15 14:19）。故障持续期间每天会有一条新提醒，恢复后会出现一条「已恢复」。本条由 GAS 看门狗自动生成，不是新闻内容。</description></item>",
+   "item": "<item><title>【已恢复】Eletric Vehicles：采集与发布已恢复正常（故障约 7 小时）</title><link>https://wsb511.github.io/rss/eletricvehicles.xml</link><guid isPermaLink=\"false\">feed-health:eletricvehicles:1797338874019:ok</guid><pubDate>Tue, 15 Dec 2026 19:37:53 GMT</pubDate><description>故障期间：12-15 20:47 至 12-16 03:37（东八区）。当时的问题：超过 6 小时没有成功采集（最后一次成功：12-15 14:19）。本条由 GAS 看门狗自动生成，不是新闻内容。</description></item>",
    "subscribed": [
     {
      "url": "https://raw.githubusercontent.com/wsb511/wsb511.github.io/main/rss/eletricvehicles.xml",
