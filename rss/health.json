@@ -1,0 +1,103 @@
+{
+ "version": 1,
+ "source": "GAS news-rss-agent FeedHealth.gs",
+ "heartbeatDay": "2026-12-15",
+ "readerFeedsKnown": false,
+ "feeds": {
+  "cnbc": {
+   "label": "CNBC Pro",
+   "path": "rss/cnbc.xml",
+   "status": "ok",
+   "since": null,
+   "recoveredAt": null,
+   "problems": [],
+   "item": null,
+   "subscribed": null
+  },
+  "barrons": {
+   "label": "Barron’s",
+   "path": "rss/barrons.xml",
+   "status": "fault",
+   "since": "2026-12-15T12:47:54.019Z",
+   "recoveredAt": null,
+   "problems": [
+    "超过 6 小时没有成功采集（最后一次成功：11-23 21:07）"
+   ],
+   "item": "<item><title>【故障·第1天】Barron’s：超过 6 小时没有成功采集（最后一次成功：11-23 21:07）</title><link>https://wsb511.github.io/rss/barrons.xml</link><guid isPermaLink=\"false\">feed-health:barrons:1797338874019:d1</guid><pubDate>Tue, 15 Dec 2026 12:47:54 GMT</pubDate><description>自 12-15 20:47（东八区）起检测到：超过 6 小时没有成功采集（最后一次成功：11-23 21:07）。故障持续期间每天会有一条新提醒，恢复后会出现一条「已恢复」。本条由 GAS 看门狗自动生成，不是新闻内容。</description></item>",
+   "subscribed": null
+  },
+  "electrek": {
+   "label": "Electrek",
+   "path": "rss/electrek.xml",
+   "status": "ok",
+   "since": null,
+   "recoveredAt": null,
+   "problems": [],
+   "item": null,
+   "subscribed": null
+  },
+  "eletricvehicles": {
+   "label": "Eletric Vehicles",
+   "path": "rss/eletricvehicles.xml",
+   "status": "fault",
+   "since": "2026-12-15T12:47:54.019Z",
+   "recoveredAt": null,
+   "problems": [
+    "超过 6 小时没有成功采集（最后一次成功：12-15 14:19）"
+   ],
+   "item": "<item><title>【故障·第1天】Eletric Vehicles：超过 6 小时没有成功采集（最后一次成功：12-15 14:19）</title><link>https://wsb511.github.io/rss/eletricvehicles.xml</link><guid isPermaLink=\"false\">feed-health:eletricvehicles:1797338874019:d1</guid><pubDate>Tue, 15 Dec 2026 12:47:54 GMT</pubDate><description>自 12-15 20:47（东八区）起检测到：超过 6 小时没有成功采集（最后一次成功：12-15 14:19）。故障持续期间每天会有一条新提醒，恢复后会出现一条「已恢复」。本条由 GAS 看门狗自动生成，不是新闻内容。</description></item>",
+   "subscribed": null
+  },
+  "x-ai": {
+   "label": "X AI",
+   "path": "rss/x-ai.xml",
+   "status": "ok",
+   "since": null,
+   "recoveredAt": null,
+   "problems": [],
+   "item": null,
+   "subscribed": null
+  },
+  "x2": {
+   "label": "X2",
+   "path": "rss/x2.xml",
+   "status": "ok",
+   "since": null,
+   "recoveredAt": null,
+   "problems": [],
+   "item": null,
+   "subscribed": null
+  },
+  "x3": {
+   "label": "X3",
+   "path": "rss/x3.xml",
+   "status": "ok",
+   "since": null,
+   "recoveredAt": null,
+   "problems": [],
+   "item": null,
+   "subscribed": null
+  },
+  "xads": {
+   "label": "X Ads",
+   "path": "rss/xads.xml",
+   "status": "ok",
+   "since": null,
+   "recoveredAt": null,
+   "problems": [],
+   "item": null,
+   "subscribed": null
+  },
+  "radar": {
+   "label": "X 舆情雷达",
+   "path": "rss/radar.xml",
+   "status": "ok",
+   "since": null,
+   "recoveredAt": null,
+   "problems": [],
+   "item": null,
+   "subscribed": null
+  }
+ },
+ "otherSubscribedSelfMade": null
+}
