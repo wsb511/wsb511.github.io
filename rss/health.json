@@ -1,7 +1,7 @@
 {
  "version": 1,
  "source": "GAS news-rss-agent FeedHealth.gs",
- "heartbeatDay": "2026-12-17",
+ "heartbeatDay": "2026-12-18",
  "readerFeedsKnown": true,
  "feeds": {
   "cnbc": {
