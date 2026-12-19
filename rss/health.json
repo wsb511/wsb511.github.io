@@ -23,11 +23,13 @@
   "barrons": {
    "label": "Barron’s",
    "path": "rss/barrons.xml",
-   "status": "ok",
-   "since": null,
+   "status": "fault",
+   "since": "2026-12-19T22:47:53.074Z",
    "recoveredAt": null,
-   "problems": [],
-   "item": null,
+   "problems": [
+    "超过 6 小时没有成功采集（最后一次成功：12-20 00:47）"
+   ],
+   "item": "<item><title>【故障·第1天】Barron’s：超过 6 小时没有成功采集（最后一次成功：12-20 00:47）</title><link>https://wsb511.github.io/rss/barrons.xml</link><guid isPermaLink=\"false\">feed-health:barrons:1797720473074:d1</guid><pubDate>Sat, 19 Dec 2026 22:47:53 GMT</pubDate><description>自 12-20 06:47（东八区）起检测到：超过 6 小时没有成功采集（最后一次成功：12-20 00:47）。故障持续期间每天会有一条新提醒，恢复后会出现一条「已恢复」。本条由 GAS 看门狗自动生成，不是新闻内容。</description></item>",
    "subscribed": [
     {
      "url": "https://raw.githubusercontent.com/wsb511/wsb511.github.io/main/rss/barrons.xml",
