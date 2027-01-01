@@ -124,7 +124,13 @@
    "recoveredAt": null,
    "problems": [],
    "item": null,
-   "subscribed": []
+   "subscribed": [
+    {
+     "url": "https://raw.githubusercontent.com/wsb511/wsb511.github.io/main/rss/xads.xml",
+     "via": "github",
+     "noticeReachesReader": true
+    }
+   ]
   },
   "radar": {
    "label": "X 舆情雷达",
